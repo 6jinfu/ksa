@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>岗位胜任力</title>
+    <link rel="stylesheet" href="./student.css" />
+    <script src="./student-data.js" defer></script>
+    <script src="./student.js" defer></script>
+  </head>
+  <body>
+    <main class="student-page" aria-label="岗位胜任力">
+      <section class="panel" aria-labelledby="position-title">
+        <header class="panel-header">
+          <img src="./student-assets/position.png" width="32" height="32" alt="" />
+          <h1 id="position-title">我的岗位：产品经理</h1>
+        </header>
+        <div id="radar-charts" class="panel-body radar-grid"></div>
+      </section>
+
+      <section class="panel courses-panel" aria-labelledby="courses-title">
+        <header class="panel-header courses-header">
+          <img src="./student-assets/courses.png" width="32" height="32" alt="" />
+          <h2 id="courses-title">推荐课程</h2>
+          <div id="course-mode-picker" class="course-mode-picker">
+            <button id="course-mode" type="button" aria-label="课程推荐方式：进阶能力" aria-haspopup="listbox" aria-expanded="false" aria-controls="course-mode-options">进阶能力</button>
+            <div id="course-mode-options" role="listbox" aria-label="课程推荐方式" hidden>
+              <div role="option" tabindex="-1" aria-selected="true" data-mode="advanced">进阶能力</div>
+              <div role="option" tabindex="-1" aria-selected="false" data-mode="required">岗位胜任力要求</div>
+            </div>
+          </div>
+        </header>
+        <div class="panel-body">
+          <div id="course-filters"></div>
+          <div id="course-results" class="course-grid"></div>
+          <p id="course-announcement" class="visually-hidden" role="status"></p>
+        </div>
+      </section>
+    </main>
+
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" hidden></button>
+    <div id="radar-tooltip" class="radar-tooltip" role="tooltip" hidden></div>
+  </body>
+</html>
